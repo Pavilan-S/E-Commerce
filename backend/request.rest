@@ -1,0 +1,9 @@
+POST http://localhost:3000/items
+Content-Type: application/json
+
+{
+  "name": "Sample Keyboard",
+  "price": 89,
+  "quantity": 45,
+  "description": "The Ergonomic Keyboard is a high-quality product designed for users seeking reliability and performance. Ideal for everyday use."
+}
